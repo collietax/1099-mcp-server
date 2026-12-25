@@ -1,0 +1,32 @@
+{
+  "name": "@collietax/1099-mcp-server",
+  "version": "0.1.0",
+  "description": "Local MCP server and CLI that tells an AI agent who gets a Form 1099-NEC or 1099-MISC, what is missing, each state's rule, and when each form is due.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "homepage": "https://github.com/collietax/1099-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/collietax/1099-mcp-server.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "1099-mcp-server": "bin/server.js",
+    "check-1099": "bin/check.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "^4.6.7"
+  }
+}

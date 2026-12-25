@@ -1,0 +1,9 @@
+payee,date,amount,type,method,classification
+Dana Reyes,2026-02-10,1200.00,services,check,individual
+Dana Reyes,2026-08-03,1400.00,services,zelle,individual
+Harbor Web LLC,2026-05-20,4800.00,services,bank_transfer,llc_s
+Northside Studio LLC,2026-06-01,3600.00,services,bank_transfer,unknown
+Pine Street Holdings,2026-01-05,18000.00,rent,check,partnership
+Lee & Osei Law PC,2026-04-14,2500.00,attorney_fees,check,c_corporation
+Milo Print,2026-07-22,5200.00,services,card,individual
+Sam Okafor,2026-09-09,900.00,services,check,individual

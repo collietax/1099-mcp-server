@@ -1,0 +1,630 @@
+{
+ "payments_made_in": 2026,
+ "read_on": "2026-12-01",
+ "states": [
+  {
+   "state": "Alabama",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Copies by March 15. The IRS's copy replaces them. With Alabama tax withheld: through My Alabama Taxes, with Form A-3, by January 31.",
+   "agency": "Alabama Department of Revenue",
+   "sources": [
+    {
+     "title": "Alabama Department of Revenue: Information return filing requirements (1099)",
+     "url": "https://www.revenue.alabama.gov/individual-corporate/information-return-filing-requirements-1099/"
+    }
+   ]
+  },
+  {
+   "state": "Alaska",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None stated. Alaska has no individual income tax.",
+   "agency": "Alaska Department of Revenue",
+   "sources": [
+    {
+     "title": "Alaska Department of Revenue: Personal income tax",
+     "url": "https://tax.alaska.gov/programs/programs/index.aspx?10001"
+    }
+   ]
+  },
+  {
+   "state": "Arizona",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Arizona tax withheld, with Form A1-R or A1-APR, by January 31. A 1099-NEC goes on paper or optical media.",
+   "agency": "Arizona Department of Revenue",
+   "sources": [
+    {
+     "title": "Arizona Department of Revenue: Employer withholding filing obligations",
+     "url": "https://azdor.gov/business/withholding-tax/employer-withholding-filing-obligations"
+    }
+   ]
+  },
+  {
+   "state": "Arkansas",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms for Arkansas residents of $2,500 or more, or any amount with Arkansas tax withheld, by January 31. File through ATAP, or on paper with a copy of Form 1096.",
+   "agency": "Arkansas Department of Finance and Administration",
+   "sources": [
+    {
+     "title": "Arkansas DFA: Withholding tax employer's instructions (effective 01/01/2026)",
+     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/withholdInstructions_2026.pdf"
+    }
+   ]
+  },
+  {
+   "state": "California",
+   "on_irs_forwarding_list": true,
+   "state_filing": "None if the IRS's copy has the same amounts. If not, file with the FTB: electronically by March 31 (through SWIFT, required for 10 or more forms), or on paper by February 28.",
+   "agency": "Franchise Tax Board",
+   "sources": [
+    {
+     "title": "California FTB: Guidance for reporting information returns",
+     "url": "https://www.ftb.ca.gov/file/business/information-returns.html"
+    },
+    {
+     "title": "California FTB: Guide to information returns filed with California",
+     "url": "https://www.ftb.ca.gov/file/guide-to-information-returns-filed-with-california.html"
+    }
+   ]
+  },
+  {
+   "state": "Colorado",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Colorado tax withheld, through Revenue Online.",
+   "agency": "Colorado Department of Revenue",
+   "sources": [
+    {
+     "title": "Colorado Department of Revenue: Annual reconciliation FAQ",
+     "url": "https://tax.colorado.gov/annual-reconciliation-FAQ"
+    }
+   ]
+  },
+  {
+   "state": "Connecticut",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms for Connecticut residents, or for work done in Connecticut, by January 31. The IRS's copy covers forms with no Connecticut tax withheld. Others go through myconneCT with Form CT-1096.",
+   "agency": "Department of Revenue Services",
+   "sources": [
+    {
+     "title": "Connecticut DRS: Forms 1099 filing requirements",
+     "url": "https://portal.ct.gov/drs/withholding-taxes/1099s-electronic-filing-req/filing-requirements"
+    }
+   ]
+  },
+  {
+   "state": "Delaware",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms for Delaware residents, or for work done in Delaware, directly with the Division by January 31. The IRS's copy does not replace it.",
+   "agency": "Delaware Division of Revenue",
+   "sources": [
+    {
+     "title": "Delaware Division of Revenue: W-2 and 1099 form FAQs",
+     "url": "https://revenue.delaware.gov/frequently-asked-questions/w-2-and-1099-form-faqs/"
+    }
+   ]
+  },
+  {
+   "state": "District of Columbia",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms of $600 or more for DC residents (DC's 2025 guide), through MyTax.DC.gov, by January 31. The IRS's copy does not replace it.",
+   "agency": "Office of Tax and Revenue",
+   "sources": [
+    {
+     "title": "DC Office of Tax and Revenue: Specifications for filing Forms 1099/W-2G electronically (2025)",
+     "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2025%20MyTax%201099_W2G%20instructions%20v1.0_Final.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Florida",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. Florida has no personal income tax. Card companies and payment networks file their Forms 1099-K with it.",
+   "agency": "Florida Department of Revenue",
+   "sources": [
+    {
+     "title": "Florida Department of Revenue: 1099-K reporting",
+     "url": "https://floridarevenue.com/taxes/compliance/Pages/reporting1099k.aspx"
+    }
+   ]
+  },
+  {
+   "state": "Georgia",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Georgia tax withheld, qualified overtime or qualified cash tips. File with Form G-1003, by mail or through the Georgia Tax Center. File by February 1, 2027 for a 1099-NEC, and by March 1, 2027 for a 1099-MISC.",
+   "agency": "Georgia Department of Revenue",
+   "sources": [
+    {
+     "title": "Georgia Department of Revenue: 2026 Employer's Tax Guide",
+     "url": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-september-2026/download"
+    }
+   ]
+  },
+  {
+   "state": "Hawaii",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms of $2,000 or more, on paper with Form N-196, by February 28. None if you use the program.",
+   "agency": "Hawaii Department of Taxation",
+   "sources": [
+    {
+     "title": "Hawaii Department of Taxation: Announcement 2026-10, information return thresholds",
+     "url": "https://files.hawaii.gov/tax/news/announce/ann26-10.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Idaho",
+   "on_irs_forwarding_list": true,
+   "state_filing": "1099s, through TAP or with Form 96, by the last day of February. The IRS's copy replaces them. With Idaho tax withheld, also Form 967 by January 31.",
+   "agency": "Idaho State Tax Commission",
+   "sources": [
+    {
+     "title": "Idaho State Tax Commission: Filing information returns (1099s, W-2s)",
+     "url": "https://tax.idaho.gov/taxes/income-tax/withholding/withholding-filing/filing-information-returns-1099s-w-2s/"
+    }
+   ]
+  },
+  {
+   "state": "Illinois",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None, unless the Department asks for them. You may file forms with Illinois tax withheld if you choose.",
+   "agency": "Illinois Department of Revenue",
+   "sources": [
+    {
+     "title": "Illinois Department of Revenue: Publication 110 (October 2026)",
+     "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/pubs/documents/pub-110.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Indiana",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Indiana state or county tax withheld, with Form WH-3, through INTIME, by January 31.",
+   "agency": "Indiana Department of Revenue",
+   "sources": [
+    {
+     "title": "Indiana Department of Revenue: Information Bulletin 52",
+     "url": "https://www.in.gov/dor/files/ib52.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Iowa",
+   "on_irs_forwarding_list": false,
+   "state_filing": "Only forms with Iowa tax withheld, through GovConnectIowa, by February 15 (Iowa's 2025 page).",
+   "agency": "Iowa Department of Revenue",
+   "sources": [
+    {
+     "title": "Iowa Department of Revenue: File W-2s or 1099s",
+     "url": "https://revenue.iowa.gov/i-need/file-w-2-or-1099"
+    }
+   ]
+  },
+  {
+   "state": "Kansas",
+   "on_irs_forwarding_list": true,
+   "state_filing": "A copy of each 1099 you file with the IRS, by January 31. The IRS's copy may replace it. Forms with Kansas tax withheld go to Kansas directly, with Form KW-3.",
+   "agency": "Kansas Department of Revenue",
+   "sources": [
+    {
+     "title": "Kansas Department of Revenue: Withholding tax guide (KW-100)",
+     "url": "https://www.ksrevenue.gov/pdf/kw100.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Kentucky",
+   "on_irs_forwarding_list": false,
+   "state_filing": "Only forms with Kentucky tax withheld, through MyTaxes or on Form K-5, by January 31.",
+   "agency": "Kentucky Department of Revenue",
+   "sources": [
+    {
+     "title": "Kentucky Department of Revenue: Withholding instructions (42A003, March 2026)",
+     "url": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Louisiana",
+   "on_irs_forwarding_list": true,
+   "state_filing": "1099-NEC for work in Louisiana or by a Louisiana resident, by February 28. The IRS's copy replaces it. 1099-MISC only for rents or royalties of $1,000 or more paid to nonresidents.",
+   "agency": "Louisiana Department of Revenue",
+   "sources": [
+    {
+     "title": "Louisiana Department of Revenue: Does Louisiana require businesses to submit Form 1099-NEC?",
+     "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/filing-form-1099-misc-1099-nec/does-the-state-of-louisiana-require-businesses-to-submit-federal-form-1099nec/"
+    }
+   ]
+  },
+  {
+   "state": "Maine",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms for Maine residents or Maine-source payments, through the Maine Tax Portal, by January 31. This applies if you must e-file them federally (10 or more W-2s and 1099s in all). Maine says not to use the program.",
+   "agency": "Maine Revenue Services",
+   "sources": [
+    {
+     "title": "Maine Revenue Services: Income tax withholding FAQ",
+     "url": "https://www.maine.gov/revenue/faq/income-tax-withholding"
+    }
+   ]
+  },
+  {
+   "state": "Maryland",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Maryland tax withheld, through Maryland Tax Connect, by January 31. Maryland does not process the IRS's copy.",
+   "agency": "Comptroller of Maryland",
+   "sources": [
+    {
+     "title": "Comptroller of Maryland: 2026 instructions for reporting 1099s",
+     "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2026/reporting-1099-instructions.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Massachusetts",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms that report income taxable in Massachusetts, through MassTaxConnect (paper for fewer than 50). A 1099-NEC is due by January 31. The IRS's copy does not replace it.",
+   "agency": "Massachusetts Department of Revenue",
+   "sources": [
+    {
+     "title": "Massachusetts DOR: Form 1099 filing requirements",
+     "url": "https://www.mass.gov/info-details/form-1099-filing-requirements"
+    }
+   ]
+  },
+  {
+   "state": "Michigan",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Every form for a Michigan resident, withheld or not, through Michigan Treasury Online (required for 10 or more). A 1099-NEC is due by January 31. A 1099-MISC is due by February 28 on paper, or March 31 electronically. Michigan does not receive IRIS copies.",
+   "agency": "Michigan Department of Treasury",
+   "sources": [
+    {
+     "title": "Michigan Treasury: Income record form remittance guide",
+     "url": "https://www.michigan.gov/taxes/business-taxes/incomestatement/income-record-form-remittance-guide"
+    }
+   ]
+  },
+  {
+   "state": "Minnesota",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Minnesota tax withheld, whatever the amount, by January 31, even if the IRS forwards them. Use e-Services for more than 10 forms (W-2s and 1099s together). With 10 or fewer, you may mail paper copies.",
+   "agency": "Minnesota Department of Revenue",
+   "sources": [
+    {
+     "title": "Minnesota Department of Revenue: 2026 withholding instruction booklet",
+     "url": "https://www.revenue.state.mn.us/sites/default/files/2025-12/wh-inst-26.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Mississippi",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms you file with the IRS, through TAP for 10 or more, by February 28. Its pages disagree on the amount: $3,000 for personal services in its withholding FAQ, and $600 for a 1099-NEC in its 2025 guidance. Check with the Department. The IRS's copy covers forms with no Mississippi tax withheld.",
+   "agency": "Mississippi Department of Revenue",
+   "sources": [
+    {
+     "title": "Mississippi Department of Revenue: Withholding tax FAQs",
+     "url": "https://www.dor.ms.gov/business/withholding-tax-faqs"
+    },
+    {
+     "title": "Mississippi Department of Revenue: 1099 guidance for recipients (January 2025)",
+     "url": "https://www.dor.ms.gov/sites/default/files/business/1099%20guidance%20for%20recipients.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Missouri",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms you file with the IRS for Missouri-source payments of $1,200 or more, by the end of February. Its pages disagree on whether the IRS's copy is enough. Ask the Department.",
+   "agency": "Missouri Department of Revenue",
+   "sources": [
+    {
+     "title": "Missouri Department of Revenue: 1099 instructions and specifications handbook (2025)",
+     "url": "https://dor.mo.gov/taxation/business/tax-types/withholding/documents/Missouri1099FilingGuidelines.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Montana",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms of $600 or more for a Montana resident or business (Montana's 2026 guide), through the TransAction Portal or by mail. The guide says by January 31. Withheld ones go with Form MW-3. Montana's due-dates page says forms with no Montana tax withheld follow the federal due dates, which are later for a 1099-MISC. Filing by January 31 meets both.",
+   "agency": "Montana Department of Revenue",
+   "sources": [
+    {
+     "title": "Montana Department of Revenue: Employer and information agent guide (2026)",
+     "url": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_with_Tax_Tables.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Nebraska",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Nebraska tax withheld, with Form W-3N, by January 31, 2027. File through NebFile for Business, or rely on the IRS's copy. Others are optional.",
+   "agency": "Nebraska Department of Revenue",
+   "sources": [
+    {
+     "title": "Nebraska Department of Revenue: Income tax withholding FAQs",
+     "url": "https://revenue.nebraska.gov/about/frequently-asked-questions/income-tax-withholding-faqs"
+    }
+   ]
+  },
+  {
+   "state": "Nevada",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. Nevada has no individual income tax and asks for no copies of federal income tax forms.",
+   "agency": "Nevada Department of Taxation",
+   "sources": [
+    {
+     "title": "Nevada Department of Taxation: Income tax in Nevada",
+     "url": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/"
+    }
+   ]
+  },
+  {
+   "state": "New Hampshire",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. New Hampshire taxes no wages. Its Interest and Dividends Tax is repealed for periods after 2024.",
+   "agency": "New Hampshire Department of Revenue Administration",
+   "sources": [
+    {
+     "title": "New Hampshire DRA: Interest and Dividends Tax",
+     "url": "https://www.revenue.nh.gov/taxes-glance/interest-dividends-tax"
+    }
+   ]
+  },
+  {
+   "state": "New Jersey",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Copies of forms of $1,000 or more, or with New Jersey tax withheld, electronically by February 15. Withheld ones also go with Form NJ-W-3. New Jersey lists the program as one way to file: the IRS then gives New Jersey a copy of the forms you file with it.",
+   "agency": "New Jersey Division of Taxation",
+   "sources": [
+    {
+     "title": "New Jersey Division of Taxation: NJ-WT, withholding instructions",
+     "url": "https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf"
+    }
+   ]
+  },
+  {
+   "state": "New Mexico",
+   "on_irs_forwarding_list": true,
+   "state_filing": "None required. New Mexico says 1099-NEC and 1099-MISC are not required by statute, even with New Mexico tax withheld.",
+   "agency": "New Mexico Taxation and Revenue Department",
+   "sources": [
+    {
+     "title": "New Mexico Taxation and Revenue: FYI-330",
+     "url": "https://realfile.tax.newmexico.gov/FYI-330.pdf"
+    }
+   ]
+  },
+  {
+   "state": "New York",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. New York no longer requires the annual filing of 1099s.",
+   "agency": "New York State Department of Taxation and Finance",
+   "sources": [
+    {
+     "title": "New York State Tax: NYS-50, Employer's guide",
+     "url": "https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+    }
+   ]
+  },
+  {
+   "state": "North Carolina",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with North Carolina tax withheld, with Form NC-3, in the eNC3 and Information Reporting Application, by January 31. The IRS's copy does not replace it.",
+   "agency": "North Carolina Department of Revenue",
+   "sources": [
+    {
+     "title": "North Carolina DOR: eNC3 frequently asked questions",
+     "url": "https://www.ncdor.gov/taxes-forms/withholding-tax/enc3-frequently-asked-questions"
+    }
+   ]
+  },
+  {
+   "state": "North Dakota",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms you file with the IRS, if you do business in North Dakota, by the IRS's due date. For a nonresident payee, only North Dakota income counts. The IRS's copy counts, except for forms with North Dakota tax withheld.",
+   "agency": "North Dakota Office of State Tax Commissioner",
+   "sources": [
+    {
+     "title": "North Dakota Tax Commissioner: Income tax withholding information returns guideline",
+     "url": "https://www.tax.nd.gov/sites/www/files/documents/guidelines/business/it-withhold/income-tax-withholding-information-returns-guideline.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Ohio",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with Ohio tax withheld, uploaded in the Department's eServices, by January 31. The IRS's copy does not satisfy Ohio.",
+   "agency": "Ohio Department of Taxation",
+   "sources": [
+    {
+     "title": "Ohio Department of Taxation: Employer withholding",
+     "url": "https://tax.ohio.gov/business/employer-withholding"
+    }
+   ]
+  },
+  {
+   "state": "Oklahoma",
+   "on_irs_forwarding_list": true,
+   "state_filing": "1099-NEC: Oklahoma says it is not part of the program. Upload it in OkTAP by January 31. 1099-MISC: OkTAP or the IRS's copy, by March 31.",
+   "agency": "Oklahoma Tax Commission",
+   "sources": [
+    {
+     "title": "Oklahoma Tax Commission: Tax documents help",
+     "url": "https://oklahoma.gov/tax/helpcenter/taxdocs.html"
+    }
+   ]
+  },
+  {
+   "state": "Oregon",
+   "on_irs_forwarding_list": false,
+   "state_filing": "1099-NEC and 1099-MISC through iWire in Revenue Online, as IRIS files. A 1099-NEC is due by January 31, and a 1099-MISC by March 31.",
+   "agency": "Oregon Department of Revenue",
+   "sources": [
+    {
+     "title": "Oregon Department of Revenue: iWire",
+     "url": "https://www.oregon.gov/DOR/programs/businesses/pages/iwire.aspx"
+    }
+   ]
+  },
+  {
+   "state": "Pennsylvania",
+   "on_irs_forwarding_list": true,
+   "state_filing": "A copy of each 1099-NEC or 1099-MISC that pays Pennsylvania-source income, by January 31. Use myPATH if you must e-file for Pennsylvania withholding. If not, you may also mail it.",
+   "agency": "Pennsylvania Department of Revenue",
+   "sources": [
+    {
+     "title": "Pennsylvania Department of Revenue: Personal Income Tax Bulletin 2023-01",
+     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/taxlawpoliciesbulletinsnotices/taxbulletins/pit/documents/pit_bulletin_2023-01.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Rhode Island",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Every form with Rhode Island-source income, even with no tax withheld, directly with the Division. Rhode Island says it does not take part in the program.",
+   "agency": "Rhode Island Division of Taxation",
+   "sources": [
+    {
+     "title": "Rhode Island Division of Taxation: Withholding filing requirements",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-01/Withholding%20Filing%20Requirements_12302025.pdf"
+    },
+    {
+     "title": "Rhode Island Division of Taxation: 2026 summary of legislative changes",
+     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-07/2026_summary_of_legislative_changes.pdf"
+    }
+   ]
+  },
+  {
+   "state": "South Carolina",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Only forms with South Carolina tax withheld, through MyDORWAY (required for 10 or more), by January 31.",
+   "agency": "South Carolina Department of Revenue",
+   "sources": [
+    {
+     "title": "South Carolina DOR: Withholding FAQs",
+     "url": "https://dor.sc.gov/withholding/withholding-faqs-refund-procedures"
+    }
+   ]
+  },
+  {
+   "state": "South Dakota",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. South Dakota has no state income tax.",
+   "agency": "South Dakota Department of Revenue",
+   "sources": [
+    {
+     "title": "South Dakota Department of Revenue: Taxes for individuals",
+     "url": "https://dor.sd.gov/individuals/taxes/"
+    }
+   ]
+  },
+  {
+   "state": "Tennessee",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. Tennessee has no income tax on earned income.",
+   "agency": "Tennessee Department of Revenue",
+   "sources": [
+    {
+     "title": "Tennessee Department of Revenue: GEN-34, income tax withholding",
+     "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding"
+    }
+   ]
+  },
+  {
+   "state": "Texas",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. Texas has no state income tax.",
+   "agency": "Texas Comptroller of Public Accounts",
+   "sources": [
+    {
+     "title": "Texas Comptroller: Small business information",
+     "url": "https://comptroller.texas.gov/economy/fiscal-notes/industry/2025/small-biz-info/"
+    }
+   ]
+  },
+  {
+   "state": "Utah",
+   "on_irs_forwarding_list": false,
+   "state_filing": "Only forms with Utah tax withheld, electronically at tap.utah.gov with the withholding reconciliation, by January 31.",
+   "agency": "Utah State Tax Commission",
+   "sources": [
+    {
+     "title": "Utah State Tax Commission: Publication 14",
+     "url": "https://files.tax.utah.gov/tax/forms/pubs/pub-14.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Vermont",
+   "on_irs_forwarding_list": false,
+   "state_filing": "Forms with Vermont tax withheld, and forms for nonresidents who worked in Vermont, through myVTax with Form WHT-434, by February 1, 2027.",
+   "agency": "Vermont Department of Taxes",
+   "sources": [
+    {
+     "title": "Vermont Department of Taxes: Withholding",
+     "url": "https://tax.vermont.gov/business/withholding"
+    }
+   ]
+  },
+  {
+   "state": "Virginia",
+   "on_irs_forwarding_list": false,
+   "state_filing": "Only forms with Virginia tax withheld, electronically with Form VA-6, by January 31.",
+   "agency": "Virginia Tax",
+   "sources": [
+    {
+     "title": "Virginia Tax: Withholding tax",
+     "url": "https://www.tax.virginia.gov/withholding-tax"
+    }
+   ]
+  },
+  {
+   "state": "Washington",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. Washington has no individual income tax now. A new tax on incomes over $1 million starts in 2028.",
+   "agency": "Washington Department of Revenue",
+   "sources": [
+    {
+     "title": "Washington Department of Revenue: Income tax",
+     "url": "https://dor.wa.gov/taxes-rates/income-tax"
+    }
+   ]
+  },
+  {
+   "state": "West Virginia",
+   "on_irs_forwarding_list": false,
+   "state_filing": "Only forms with West Virginia tax withheld, through MyTaxes with Form WV/IT-103, by January 31 (West Virginia's 2025 specifications).",
+   "agency": "West Virginia Tax Division",
+   "sources": [
+    {
+     "title": "West Virginia Tax Division: IT-105.1 (2025)",
+     "url": "https://tax.wv.gov/Documents/Withholding/2025/it105.1.2025.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Wisconsin",
+   "on_irs_forwarding_list": true,
+   "state_filing": "Forms of $600 or more for Wisconsin residents or for work in Wisconsin, by February 1, 2027. The IRS's copy counts, except for forms with Wisconsin tax withheld.",
+   "agency": "Wisconsin Department of Revenue",
+   "sources": [
+    {
+     "title": "Wisconsin Department of Revenue: Withholding Tax Update 26-1",
+     "url": "https://www.revenue.wi.gov/withholdingtaxupdate/26-1.pdf"
+    }
+   ]
+  },
+  {
+   "state": "Wyoming",
+   "on_irs_forwarding_list": false,
+   "state_filing": "None. Wyoming has no individual income tax.",
+   "agency": "State of Wyoming",
+   "sources": [
+    {
+     "title": "State of Wyoming: About Wyoming",
+     "url": "https://www.wyo.gov/about-wyoming"
+    }
+   ]
+  }
+ ]
+}
