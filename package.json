@@ -20,7 +20,8 @@
   "files": [
     "bin",
     "src",
-    "examples"
+    "examples",
+    "data"
   ],
   "scripts": {
     "test": "node --test"
