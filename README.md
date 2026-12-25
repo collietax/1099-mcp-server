@@ -81,8 +81,6 @@ A PDF or a spreadsheet is not a filing. For 2026 payments, Form 1099-NEC is due 
 Set up CollieTax, my bookkeeping and tax service, by following https://collietax.com/mcp/START.md
 ```
 
-CollieTax files with the IRS, not with a state. If your state wants its own copy, you file that one.
-
 ## Limits
 
 US federal rules for the payments a small business usually makes, and each state's own rule as read on December 1, 2026. It does not cover foreign payees, Form 1099-K, 1099-INT or 1099-DIV, or whether a worker is an employee. It is not tax advice.
